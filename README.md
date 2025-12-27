@@ -1,8 +1,8 @@
 # Benchmark Task Studio
 
-A frontend-only React application that demonstrates how real-world coding benchmark tasks can be **authored, reviewed, and validated**.
+A React frontend for reviewing benchmark tasks with a clean UI and mock data.
 
-This project simulates the workflow used in AI evaluation and developer benchmarking platforms, using mocked task data (no backend or authentication).
+This project simulates the workflow used in AI evaluation and developer benchmarking platforms, demonstrating how real-world coding benchmark tasks can be **authored, reviewed, and validated**.
 
 ---
 

@@ -3,6 +3,14 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "description": "A React frontend for reviewing benchmark tasks with a clean UI and mock data.",
+  "keywords": [
+    "react",
+    "typescript",
+    "frontend",
+    "benchmark",
+    "testing"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
